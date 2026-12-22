@@ -1,10 +1,5 @@
-# ECZ AI Subtitle Studio
+# ECZ AI Subtitle Studio v3
 
-Streamlit web app for generating Hindi/English subtitles and word-by-word captions with faster-whisper.
+Streamlit app for Hindi/English subtitles, animated word captions, multiple animation presets, SRT/TXT export and final MP4 preview.
 
-## Deploy
-Deploy this repository with Streamlit Community Cloud and set the app file path to `streamlit_app.py`.
-
-System package: `ffmpeg` (listed in `packages.txt`).
-
-The first run downloads the Whisper model and may take several minutes. Start with short videos. Free hosting has resource, execution-time, and upload limits.
+Deploy on Streamlit Community Cloud with main file `streamlit_app.py`.
